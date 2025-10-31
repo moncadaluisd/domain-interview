@@ -60,7 +60,6 @@ DB_PASSWORD=your_password
 **For SQLite:**
 ```env
 DB_CONNECTION=sqlite
-DB_DATABASE=/absolute/path/to/database/database.sqlite
 ```
 
 If using SQLite, create the database file:
